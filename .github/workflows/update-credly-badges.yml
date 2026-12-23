@@ -19,7 +19,8 @@ jobs:
         with:
           credly-username: "yevhen-sheinin"
       - name: Fix broken Credly image URLs
-        run: sed -i 's|/size/100x100||g' README.md
+        run: sed -i -E "s|/size/100x100||g; s|(https://images\.credly\.com/[^\"']+)|\1?v=$RANDOM|g" README.md
+
 
       - name: Commit changes
         run: |
