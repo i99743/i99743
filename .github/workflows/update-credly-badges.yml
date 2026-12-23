@@ -18,6 +18,8 @@ jobs:
         uses: Sagargupta16/credly-badge-readme-action@v1
         with:
           credly-username: "yevhen-sheinin"
+      - name: Fix broken Credly image URLs
+        run: sed -i 's|/size/100x100||g' README.md
 
       - name: Commit changes
         run: |
