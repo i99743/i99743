@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="badges/ibm/IBM_AI_Fundamentals_Foundations_for_Understanding_AI.png" alt="Badge" width="190">
+  <img src="badges/ibm/IBM_AI_Fundamentals_Foundations_for_Understanding_AI.png" alt="Badge" width="150">
   <img src="badges/ibm/IBM_AI_Fundamentals_Language_and_Vision_in_AI.png" alt="Badge" width="190">
   <img src="badges/ibm/IBM_Cloud_ComputingFundamentals.png" alt="Badge" width="190">
   <img src="badges/ibm/IBM_Cybersecurity_Fundamentals.png" alt="Badge" width="190">
