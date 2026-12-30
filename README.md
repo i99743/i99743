@@ -17,7 +17,4 @@
   <img src="badges/cisco/Cisco_Linux_Essentials.png" alt="Badge" width="128">
   <img src="badges/cisco/Cisco_Linux_Unhatched.png" alt="Badge" width="128">
 
-
 </div>
-
-#<br>
