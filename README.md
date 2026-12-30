@@ -9,7 +9,7 @@
 
  </div>
  
- <div align="center">
+<div align="center">
   <img src="badges/cisco/Cisco_AI_Fundamentals_Language_and_Vision_in_AI.png" alt="Badge" width="128">
   <img src="badges/cisco/Cisco_AI_Fundamentals_Foundations_for_Understanding_AI.png" alt="Badge" width="128">
   <img src="badges/cisco/Cisco_Introduction_to_Cybersecurity.png" alt="Badge" width="128">
