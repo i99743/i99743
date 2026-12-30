@@ -4,7 +4,6 @@
   <img src="badges/ibm/IBM_AI_Fundamentals_Language_and_Vision_in_AI.png" alt="Badge" width="128">
   <img src="badges/ibm/IBM_Cloud_ComputingFundamentals.png" alt="Badge" width="128">
   <img src="badges/ibm/IBM_Cybersecurity_Fundamentals.png" alt="Badge" width="128">
-<br>
   <img src="badges/ibm/IBM_Information_Technology_Fundamentals.png" alt="Badge" width="128">
   <img src="badges/ibm/IBM_Journey_to_Cloud_Transforming_your_Culture.png" alt="Badge" width="128">
 
@@ -20,3 +19,5 @@
 
 
 </div>
+
+#<br>
